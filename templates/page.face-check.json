@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Is that news photo genuine?",
+        "widget": "both"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
